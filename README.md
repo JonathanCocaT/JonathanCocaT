@@ -3,7 +3,7 @@
 **Data Analytics Engineering student** at Unicervantes (Bogotá, Colombia) and **Software Analysis and Development Technologist** (SENA).
 I like turning raw data into clear answers that help people make decisions.
 
-🎯 **Currently:** building a data analytics portfolio and looking for **data analyst internships in Luxembourg** (2027–2028).
+🎯 **Currently:** building a data analytics portfolio and looking for **data analyst internships and junior roles in Germany** (2027–2028).
 
 ---
 
@@ -27,7 +27,7 @@ I like turning raw data into clear answers that help people make decisions.
 | [Internship Management System](https://github.com/JonathanCocaT/sistema-gestion-practicas) | Web platform that manages the full internship process for 100+ students: 4 roles, 16 use cases, 33-table database | PHP, MySQL, JavaScript |
 | *Coming soon:* Exploratory Data Analysis | Analysis of Colombian open data | Python, pandas |
 | *Coming soon:* Sales SQL Analytics | Analytical queries on a sales database | SQL |
-| *Coming soon:* Luxembourg Dashboard | Interactive dashboard with Luxembourg open data | Power BI |
+| *Coming soon:* Germany Open Data Dashboard | Interactive dashboard with German open data (GovData) | Power BI |
 
 ---
 
@@ -35,7 +35,7 @@ I like turning raw data into clear answers that help people make decisions.
 
 - Data visualization and storytelling with Power BI
 - Machine Learning with scikit-learn
-- English (daily practice) and French (beginner)
+- English (daily practice) and German (beginner)
 
 ---
 
